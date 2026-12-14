@@ -3,7 +3,7 @@
 A small Godot 4.8 project demonstrating how to compare the rendering cost of 200 enemies
 and 24 layers of fog directly in the 2D editor.
 
-Open `src/dungeon/dungeon.tscn` and enable `View Information` and `View Frametime` from
+Open `src/dungeon/dungeon.tscn` and enable `Show Information` and `Show Frame Time` from
 the 2D editor's `View` menu.
 
 Use the eye icons in the Scene dock to hide `Enemies` and `LayeredFog` one at a time.
