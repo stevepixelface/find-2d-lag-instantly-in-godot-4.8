@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://j75cqsw8jxjt"]
+
+[ext_resource type="Texture2D" uid="uid://ca7ccvwji1ych" path="res://assets/sprites/moonlit_keep.png" id="1_mxyjm"]
+
+[sub_resource type="Gradient" id="Gradient_5tq1m"]
+offsets = PackedFloat32Array(0, 0.13, 0.32, 0.55, 0.8, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.9, 1, 1, 1, 0.53, 1, 1, 1, 0.22, 1, 1, 1, 0.05, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6j48m"]
+gradient = SubResource("Gradient_5tq1m")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_pxvi6"]
+blend_mode = 1
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_k2g1r"]
+light_mode = 1
+
+[sub_resource type="Curve" id="Curve_kttda"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.45, 0.82), 0.0, 0.0, 0, 0, Vector2(1, 0.14), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_m7qcl"]
+offsets = PackedFloat32Array(0, 0.27, 0.64, 1)
+colors = PackedColorArray(1, 1, 0.7372549, 1, 1, 0.8627451, 0.3254902, 1, 1, 0.4627451, 0.101960786, 1, 1, 0.28627452, 0.015686275, 0.09411765)
+
+[sub_resource type="Gradient" id="Gradient_c00p5"]
+offsets = PackedFloat32Array(0, 0.33, 0.62, 1)
+colors = PackedColorArray(1, 0.94509804, 0.7647059, 1, 1, 0.74509805, 0.33333334, 1, 1, 0.45490196, 0.039215688, 0.80784315, 1, 0.3019608, 0, 0)
+
+[sub_resource type="Animation" id="Animation_847qw"]
+length = 0.01
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.46]
+}
+
+[sub_resource type="Animation" id="Animation_2rb4u"]
+length = 2.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9, 1.05, 1.2, 1.35, 1.5, 1.65, 1.8, 1.95, 2.1, 2.25, 2.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [1.46, 1.5549, 1.4307999999999998, 1.5914000000000001, 1.4965, 1.3723999999999998, 1.4307999999999998, 1.5622, 1.5110999999999999, 1.5768, 1.3286, 1.4672999999999998, 1.4307999999999998, 1.5622, 1.4162, 1.5038, 1.46]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_udgqp"]
+_data = {
+&"RESET": SubResource("Animation_847qw"),
+&"flicker": SubResource("Animation_2rb4u")
+}
+
+[node name="Torch" type="PointLight2D" unique_id=1322880904]
+color = Color(1, 0.45490196, 0.101960786, 1)
+energy = 1.46
+texture = SubResource("GradientTexture2D_6j48m")
+texture_scale = 1.12
+
+[node name="Glow" type="Sprite2D" parent="." unique_id=1856620944]
+self_modulate = Color(1, 0.29, 0.018, 0.49)
+material = SubResource("CanvasItemMaterial_pxvi6")
+scale = Vector2(0.375, 0.375)
+texture = SubResource("GradientTexture2D_6j48m")
+
+[node name="Handle" type="Sprite2D" parent="." unique_id=104560970]
+self_modulate = Color(1, 0.8509804, 0.60784316, 1)
+material = SubResource("CanvasItemMaterial_k2g1r")
+position = Vector2(0, 5)
+texture = ExtResource("1_mxyjm")
+hframes = 12
+vframes = 11
+frame = 125
+
+[node name="Flame" type="CPUParticles2D" parent="." unique_id=1472196344]
+material = SubResource("CanvasItemMaterial_k2g1r")
+position = Vector2(0, 1)
+amount = 24
+lifetime = 0.52
+preprocess = 0.65
+fixed_fps = 15
+draw_order = 1
+emission_shape = 3
+emission_rect_extents = Vector2(1.2, 0.4)
+direction = Vector2(0, -1)
+spread = 12.0
+gravity = Vector2(-1, -6)
+initial_velocity_min = 9.0
+initial_velocity_max = 15.0
+scale_amount_min = 3.0
+scale_amount_max = 4.0
+scale_amount_curve = SubResource("Curve_kttda")
+color_ramp = SubResource("Gradient_m7qcl")
+
+[node name="Sparks" type="CPUParticles2D" parent="." unique_id=2002101858]
+material = SubResource("CanvasItemMaterial_pxvi6")
+position = Vector2(0, -4)
+amount = 5
+lifetime = 1.6
+preprocess = 1.6
+randomness = 0.5
+lifetime_randomness = 0.32
+emission_shape = 3
+emission_rect_extents = Vector2(2, 1)
+direction = Vector2(0, -1)
+spread = 32.0
+gravity = Vector2(0, -3)
+initial_velocity_min = 7.0
+initial_velocity_max = 13.0
+color_ramp = SubResource("Gradient_c00p5")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=877276490]
+libraries/ = SubResource("AnimationLibrary_udgqp")
+autoplay = &"flicker"

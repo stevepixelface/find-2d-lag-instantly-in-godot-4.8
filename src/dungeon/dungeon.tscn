@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cb1ak1j8h84pm"]
+
+[ext_resource type="PackedScene" uid="uid://dcp2f0a81871b" path="res://src/dungeon/room.tscn" id="1_room"]
+[ext_resource type="PackedScene" uid="uid://gepho627k7nq" path="res://src/dungeon/enemies.tscn" id="2_enemies"]
+[ext_resource type="PackedScene" uid="uid://bowvse2oe1jgr" path="res://src/fog/layered_fog.tscn" id="3_fog"]
+[ext_resource type="Texture2D" uid="uid://c87tgjyhxrtka" path="res://assets/fog/baked_fog.png" id="4_baked"]
+[ext_resource type="Material" uid="uid://dpbxkbolv048h" path="res://src/fog/fog_material.tres" id="5_material"]
+
+[node name="Dungeon" type="Node2D" unique_id=744158549]
+
+[node name="Room" parent="." unique_id=1157428171 instance=ExtResource("1_room")]
+
+[node name="Enemies" parent="." unique_id=338779633 instance=ExtResource("2_enemies")]
+
+[node name="LayeredFog" parent="." unique_id=1262991072 instance=ExtResource("3_fog")]
+
+[node name="BakedFog" type="Sprite2D" parent="." unique_id=1982050778]
+visible = false
+material = ExtResource("5_material")
+scale = Vector2(2, 2)
+texture = ExtResource("4_baked")
+centered = false

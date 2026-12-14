@@ -1,0 +1,830 @@
+[gd_scene format=3 uid="uid://gepho627k7nq"]
+
+[ext_resource type="Texture2D" uid="uid://ca7ccvwji1ych" path="res://assets/sprites/moonlit_keep.png" id="1_c5p6p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ty5ty"]
+resource_name = "Imp"
+atlas = ExtResource("1_c5p6p")
+region = Rect2(32, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_itijq"]
+resource_name = "Bat"
+atlas = ExtResource("1_c5p6p")
+region = Rect2(0, 160, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n50x2"]
+resource_name = "Scarab"
+atlas = ExtResource("1_c5p6p")
+region = Rect2(32, 160, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y2pwr"]
+resource_name = "Ghost"
+atlas = ExtResource("1_c5p6p")
+region = Rect2(16, 160, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_baiw5"]
+resource_name = "Slime"
+atlas = ExtResource("1_c5p6p")
+region = Rect2(0, 144, 16, 16)
+
+[node name="Enemies" type="Node2D" unique_id=338779633]
+
+[node name="Imp35" type="Sprite2D" parent="." unique_id=2012480257]
+position = Vector2(344, 54)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp01" type="Sprite2D" parent="." unique_id=1594760325]
+position = Vector2(214, 55)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp03" type="Sprite2D" parent="." unique_id=1326008015]
+position = Vector2(166, 56)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Bat35" type="Sprite2D" parent="." unique_id=1789795766]
+position = Vector2(298, 57)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp11" type="Sprite2D" parent="." unique_id=1909377204]
+position = Vector2(197, 58)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab16" type="Sprite2D" parent="." unique_id=1690521629]
+position = Vector2(314, 59)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Ghost15" type="Sprite2D" parent="." unique_id=821603066]
+position = Vector2(453, 69)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Ghost09" type="Sprite2D" parent="." unique_id=44518624]
+position = Vector2(394, 70)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Imp37" type="Sprite2D" parent="." unique_id=86983704]
+position = Vector2(182, 71)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp05" type="Sprite2D" parent="." unique_id=1102789561]
+position = Vector2(215, 72)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Ghost27" type="Sprite2D" parent="." unique_id=193192462]
+position = Vector2(22, 73)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Ghost11" type="Sprite2D" parent="." unique_id=92736609]
+position = Vector2(54, 75)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Slime26" type="Sprite2D" parent="." unique_id=699137999]
+position = Vector2(423, 75)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Slime30" type="Sprite2D" parent="." unique_id=1819932243]
+position = Vector2(91, 85)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Ghost16" type="Sprite2D" parent="." unique_id=430021323]
+position = Vector2(105, 86)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Scarab30" type="Sprite2D" parent="." unique_id=622991887]
+position = Vector2(295, 86)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Ghost21" type="Sprite2D" parent="." unique_id=2050458633]
+position = Vector2(471, 87)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Bat52" type="Sprite2D" parent="." unique_id=2093590692]
+position = Vector2(182, 89)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime11" type="Sprite2D" parent="." unique_id=1584515975]
+position = Vector2(55, 90)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Ghost20" type="Sprite2D" parent="." unique_id=491776203]
+position = Vector2(122, 90)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Bat49" type="Sprite2D" parent="." unique_id=1578979315]
+position = Vector2(197, 90)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp16" type="Sprite2D" parent="." unique_id=2054199185]
+position = Vector2(214, 90)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab37" type="Sprite2D" parent="." unique_id=1609925025]
+position = Vector2(325, 90)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Slime22" type="Sprite2D" parent="." unique_id=953608135]
+position = Vector2(443, 90)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Ghost14" type="Sprite2D" parent="." unique_id=1428781619]
+position = Vector2(406, 91)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Scarab21" type="Sprite2D" parent="." unique_id=1306216483]
+position = Vector2(281, 101)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat27" type="Sprite2D" parent="." unique_id=1278191488]
+position = Vector2(294, 101)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat10" type="Sprite2D" parent="." unique_id=2019944109]
+position = Vector2(426, 101)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat41" type="Sprite2D" parent="." unique_id=1994546251]
+position = Vector2(453, 101)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat51" type="Sprite2D" parent="." unique_id=724006657]
+position = Vector2(486, 101)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime05" type="Sprite2D" parent="." unique_id=1426698623]
+position = Vector2(118, 103)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Scarab14" type="Sprite2D" parent="." unique_id=2125165886]
+position = Vector2(214, 103)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Scarab06" type="Sprite2D" parent="." unique_id=832396383]
+position = Vector2(250, 103)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Ghost19" type="Sprite2D" parent="." unique_id=1792221830]
+position = Vector2(440, 103)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Scarab07" type="Sprite2D" parent="." unique_id=1760584985]
+position = Vector2(264, 104)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat36" type="Sprite2D" parent="." unique_id=612502152]
+position = Vector2(408, 105)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime18" type="Sprite2D" parent="." unique_id=351637547]
+position = Vector2(69, 106)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat24" type="Sprite2D" parent="." unique_id=913229941]
+position = Vector2(89, 106)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat43" type="Sprite2D" parent="." unique_id=1391607459]
+position = Vector2(234, 107)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp42" type="Sprite2D" parent="." unique_id=1943052323]
+position = Vector2(40, 117)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp24" type="Sprite2D" parent="." unique_id=177372283]
+position = Vector2(152, 117)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab39" type="Sprite2D" parent="." unique_id=811100160]
+position = Vector2(376, 117)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat39" type="Sprite2D" parent="." unique_id=1285425053]
+position = Vector2(395, 117)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp39" type="Sprite2D" parent="." unique_id=1388057636]
+position = Vector2(25, 118)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp04" type="Sprite2D" parent="." unique_id=907054522]
+position = Vector2(424, 118)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp23" type="Sprite2D" parent="." unique_id=1064301847]
+position = Vector2(441, 118)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp12" type="Sprite2D" parent="." unique_id=1428166681]
+position = Vector2(491, 118)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp26" type="Sprite2D" parent="." unique_id=174018806]
+position = Vector2(296, 119)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp25" type="Sprite2D" parent="." unique_id=242757276]
+position = Vector2(363, 119)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Bat37" type="Sprite2D" parent="." unique_id=1163194577]
+position = Vector2(56, 120)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp32" type="Sprite2D" parent="." unique_id=439259803]
+position = Vector2(281, 120)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab10" type="Sprite2D" parent="." unique_id=842707459]
+position = Vector2(410, 120)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat40" type="Sprite2D" parent="." unique_id=1067683174]
+position = Vector2(504, 120)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Scarab26" type="Sprite2D" parent="." unique_id=281871272]
+position = Vector2(69, 121)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat30" type="Sprite2D" parent="." unique_id=331750515]
+position = Vector2(85, 121)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat50" type="Sprite2D" parent="." unique_id=927269150]
+position = Vector2(326, 121)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp38" type="Sprite2D" parent="." unique_id=520328135]
+position = Vector2(342, 121)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp34" type="Sprite2D" parent="." unique_id=1884659534]
+position = Vector2(10, 122)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp06" type="Sprite2D" parent="." unique_id=201982495]
+position = Vector2(215, 122)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp07" type="Sprite2D" parent="." unique_id=1396766828]
+position = Vector2(235, 122)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp15" type="Sprite2D" parent="." unique_id=1821775630]
+position = Vector2(138, 123)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab12" type="Sprite2D" parent="." unique_id=1778331477]
+position = Vector2(187, 123)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Imp22" type="Sprite2D" parent="." unique_id=405165016]
+position = Vector2(456, 123)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab25" type="Sprite2D" parent="." unique_id=750487070]
+position = Vector2(475, 123)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat16" type="Sprite2D" parent="." unique_id=1535320529]
+position = Vector2(359, 133)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp41" type="Sprite2D" parent="." unique_id=1604693767]
+position = Vector2(38, 134)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab24" type="Sprite2D" parent="." unique_id=1604625308]
+position = Vector2(72, 134)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Slime31" type="Sprite2D" parent="." unique_id=1350919720]
+position = Vector2(167, 134)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Slime01" type="Sprite2D" parent="." unique_id=128556839]
+position = Vector2(216, 135)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Ghost03" type="Sprite2D" parent="." unique_id=1081785502]
+position = Vector2(297, 135)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Imp30" type="Sprite2D" parent="." unique_id=739278806]
+position = Vector2(117, 136)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab20" type="Sprite2D" parent="." unique_id=761260132]
+position = Vector2(133, 136)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Scarab08" type="Sprite2D" parent="." unique_id=287122156]
+position = Vector2(149, 136)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Imp40" type="Sprite2D" parent="." unique_id=1966307370]
+position = Vector2(184, 136)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab02" type="Sprite2D" parent="." unique_id=1970716222]
+position = Vector2(202, 136)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Slime13" type="Sprite2D" parent="." unique_id=1945624338]
+position = Vector2(329, 136)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Scarab28" type="Sprite2D" parent="." unique_id=179908455]
+position = Vector2(344, 136)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Ghost22" type="Sprite2D" parent="." unique_id=941894398]
+position = Vector2(502, 136)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Scarab29" type="Sprite2D" parent="." unique_id=430989043]
+position = Vector2(8, 137)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat48" type="Sprite2D" parent="." unique_id=1598999180]
+position = Vector2(315, 137)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat14" type="Sprite2D" parent="." unique_id=168079979]
+position = Vector2(389, 138)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime23" type="Sprite2D" parent="." unique_id=458276617]
+position = Vector2(408, 138)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat26" type="Sprite2D" parent="." unique_id=2098804578]
+position = Vector2(440, 138)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime16" type="Sprite2D" parent="." unique_id=303791281]
+position = Vector2(454, 138)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat15" type="Sprite2D" parent="." unique_id=1436151344]
+position = Vector2(374, 139)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Ghost26" type="Sprite2D" parent="." unique_id=1463077335]
+position = Vector2(216, 149)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Slime09" type="Sprite2D" parent="." unique_id=780278057]
+position = Vector2(504, 149)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Slime10" type="Sprite2D" parent="." unique_id=88830379]
+position = Vector2(136, 150)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Ghost06" type="Sprite2D" parent="." unique_id=199328365]
+position = Vector2(150, 150)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Ghost05" type="Sprite2D" parent="." unique_id=1835736582]
+position = Vector2(182, 150)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Scarab34" type="Sprite2D" parent="." unique_id=1231672628]
+position = Vector2(200, 150)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Imp02" type="Sprite2D" parent="." unique_id=332798024]
+position = Vector2(344, 150)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Ghost01" type="Sprite2D" parent="." unique_id=499692131]
+position = Vector2(488, 150)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Ghost24" type="Sprite2D" parent="." unique_id=593329892]
+position = Vector2(9, 151)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Slime07" type="Sprite2D" parent="." unique_id=2002192132]
+position = Vector2(169, 151)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Scarab15" type="Sprite2D" parent="." unique_id=136655532]
+position = Vector2(22, 153)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Scarab11" type="Sprite2D" parent="." unique_id=882604189]
+position = Vector2(107, 153)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Imp17" type="Sprite2D" parent="." unique_id=1878868355]
+position = Vector2(123, 153)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Bat46" type="Sprite2D" parent="." unique_id=218482543]
+position = Vector2(379, 153)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime19" type="Sprite2D" parent="." unique_id=2113482924]
+position = Vector2(406, 153)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Slime04" type="Sprite2D" parent="." unique_id=109648843]
+position = Vector2(470, 153)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Slime17" type="Sprite2D" parent="." unique_id=1941371941]
+position = Vector2(294, 154)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Slime24" type="Sprite2D" parent="." unique_id=1155352551]
+position = Vector2(326, 154)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Scarab19" type="Sprite2D" parent="." unique_id=1723292919]
+position = Vector2(362, 154)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat47" type="Sprite2D" parent="." unique_id=1090420402]
+position = Vector2(310, 155)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp31" type="Sprite2D" parent="." unique_id=2017731290]
+position = Vector2(152, 166)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Ghost28" type="Sprite2D" parent="." unique_id=1019672805]
+position = Vector2(107, 167)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Scarab33" type="Sprite2D" parent="." unique_id=833123115]
+position = Vector2(121, 167)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Ghost29" type="Sprite2D" parent="." unique_id=1558139853]
+position = Vector2(200, 167)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Slime15" type="Sprite2D" parent="." unique_id=975705974]
+position = Vector2(215, 167)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Slime34" type="Sprite2D" parent="." unique_id=703851470]
+position = Vector2(325, 167)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat21" type="Sprite2D" parent="." unique_id=1066411384]
+position = Vector2(373, 167)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Ghost10" type="Sprite2D" parent="." unique_id=2072714779]
+position = Vector2(393, 167)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Imp08" type="Sprite2D" parent="." unique_id=417623196]
+position = Vector2(311, 168)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab17" type="Sprite2D" parent="." unique_id=1746051181]
+position = Vector2(165, 169)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat44" type="Sprite2D" parent="." unique_id=549485494]
+position = Vector2(357, 170)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Scarab36" type="Sprite2D" parent="." unique_id=648084239]
+position = Vector2(343, 171)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Imp20" type="Sprite2D" parent="." unique_id=667398742]
+position = Vector2(154, 181)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Bat42" type="Sprite2D" parent="." unique_id=1283041144]
+position = Vector2(202, 182)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp09" type="Sprite2D" parent="." unique_id=1153634260]
+position = Vector2(218, 182)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Bat34" type="Sprite2D" parent="." unique_id=2024403228]
+position = Vector2(234, 182)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime03" type="Sprite2D" parent="." unique_id=2068087388]
+position = Vector2(406, 182)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Ghost12" type="Sprite2D" parent="." unique_id=633254432]
+position = Vector2(106, 183)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Slime28" type="Sprite2D" parent="." unique_id=753353007]
+position = Vector2(311, 183)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Ghost23" type="Sprite2D" parent="." unique_id=960475923]
+position = Vector2(362, 185)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Bat53" type="Sprite2D" parent="." unique_id=140973785]
+position = Vector2(119, 186)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp33" type="Sprite2D" parent="." unique_id=490328841]
+position = Vector2(295, 187)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp10" type="Sprite2D" parent="." unique_id=978157932]
+position = Vector2(103, 197)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Bat20" type="Sprite2D" parent="." unique_id=746876021]
+position = Vector2(283, 198)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Ghost02" type="Sprite2D" parent="." unique_id=799946230]
+position = Vector2(408, 199)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Bat01" type="Sprite2D" parent="." unique_id=1836867911]
+position = Vector2(264, 200)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime35" type="Sprite2D" parent="." unique_id=191580652]
+position = Vector2(394, 200)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Imp28" type="Sprite2D" parent="." unique_id=384535724]
+position = Vector2(230, 201)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Slime14" type="Sprite2D" parent="." unique_id=1613144592]
+position = Vector2(251, 203)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat02" type="Sprite2D" parent="." unique_id=1682880600]
+position = Vector2(107, 213)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Ghost08" type="Sprite2D" parent="." unique_id=238460385]
+position = Vector2(377, 215)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Imp29" type="Sprite2D" parent="." unique_id=548890760]
+position = Vector2(232, 216)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab18" type="Sprite2D" parent="." unique_id=557313089]
+position = Vector2(277, 217)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Slime08" type="Sprite2D" parent="." unique_id=1883866312]
+position = Vector2(390, 217)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Slime29" type="Sprite2D" parent="." unique_id=425658095]
+position = Vector2(411, 217)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Scarab13" type="Sprite2D" parent="." unique_id=1876690816]
+position = Vector2(122, 219)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat33" type="Sprite2D" parent="." unique_id=1684071524]
+position = Vector2(245, 219)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp13" type="Sprite2D" parent="." unique_id=1703864278]
+position = Vector2(230, 229)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Bat31" type="Sprite2D" parent="." unique_id=409094100]
+position = Vector2(54, 231)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat08" type="Sprite2D" parent="." unique_id=1326101566]
+position = Vector2(73, 231)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat38" type="Sprite2D" parent="." unique_id=979355670]
+position = Vector2(104, 231)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat11" type="Sprite2D" parent="." unique_id=347556303]
+position = Vector2(8, 232)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Scarab23" type="Sprite2D" parent="." unique_id=301088262]
+position = Vector2(90, 232)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat25" type="Sprite2D" parent="." unique_id=1225321707]
+position = Vector2(247, 232)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Scarab27" type="Sprite2D" parent="." unique_id=1426599004]
+position = Vector2(266, 232)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Slime02" type="Sprite2D" parent="." unique_id=465142911]
+position = Vector2(373, 232)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat18" type="Sprite2D" parent="." unique_id=1179885554]
+position = Vector2(279, 233)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat19" type="Sprite2D" parent="." unique_id=1185528093]
+position = Vector2(118, 234)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat12" type="Sprite2D" parent="." unique_id=8013523]
+position = Vector2(40, 235)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Scarab09" type="Sprite2D" parent="." unique_id=1743752968]
+position = Vector2(135, 235)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Scarab04" type="Sprite2D" parent="." unique_id=106800710]
+position = Vector2(231, 246)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Slime33" type="Sprite2D" parent="." unique_id=1843313821]
+position = Vector2(374, 246)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat28" type="Sprite2D" parent="." unique_id=1296617165]
+position = Vector2(119, 247)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp19" type="Sprite2D" parent="." unique_id=1872307745]
+position = Vector2(261, 247)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab05" type="Sprite2D" parent="." unique_id=563991611]
+position = Vector2(136, 248)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Ghost18" type="Sprite2D" parent="." unique_id=472375577]
+position = Vector2(279, 251)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Scarab31" type="Sprite2D" parent="." unique_id=138122404]
+position = Vector2(39, 261)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Scarab35" type="Sprite2D" parent="." unique_id=187411400]
+position = Vector2(136, 261)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat04" type="Sprite2D" parent="." unique_id=1265285306]
+position = Vector2(85, 262)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat29" type="Sprite2D" parent="." unique_id=395459417]
+position = Vector2(149, 262)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Scarab32" type="Sprite2D" parent="." unique_id=1472469418]
+position = Vector2(22, 263)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Imp14" type="Sprite2D" parent="." unique_id=1120245384]
+position = Vector2(229, 263)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Ghost13" type="Sprite2D" parent="." unique_id=706376974]
+position = Vector2(167, 264)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Bat03" type="Sprite2D" parent="." unique_id=1066271897]
+position = Vector2(184, 264)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat54" type="Sprite2D" parent="." unique_id=766573266]
+position = Vector2(215, 264)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime06" type="Sprite2D" parent="." unique_id=309871183]
+position = Vector2(261, 264)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Ghost17" type="Sprite2D" parent="." unique_id=319904696]
+position = Vector2(361, 264)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Bat17" type="Sprite2D" parent="." unique_id=363968407]
+position = Vector2(123, 266)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Imp18" type="Sprite2D" parent="." unique_id=1848896030]
+position = Vector2(202, 266)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Bat13" type="Sprite2D" parent="." unique_id=520402655]
+position = Vector2(246, 266)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Ghost07" type="Sprite2D" parent="." unique_id=1739701747]
+position = Vector2(277, 266)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Scarab03" type="Sprite2D" parent="." unique_id=1209195711]
+position = Vector2(344, 266)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat45" type="Sprite2D" parent="." unique_id=264899492]
+position = Vector2(56, 267)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Ghost25" type="Sprite2D" parent="." unique_id=23052251]
+position = Vector2(294, 267)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Scarab22" type="Sprite2D" parent="." unique_id=1533153321]
+position = Vector2(91, 277)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Ghost04" type="Sprite2D" parent="." unique_id=1443516012]
+position = Vector2(150, 277)
+texture = SubResource("AtlasTexture_y2pwr")
+
+[node name="Imp36" type="Sprite2D" parent="." unique_id=205175270]
+position = Vector2(171, 277)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Scarab01" type="Sprite2D" parent="." unique_id=196610195]
+position = Vector2(314, 277)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat07" type="Sprite2D" parent="." unique_id=1158024419]
+position = Vector2(39, 278)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime25" type="Sprite2D" parent="." unique_id=2042343061]
+position = Vector2(214, 278)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat05" type="Sprite2D" parent="." unique_id=1677183874]
+position = Vector2(265, 278)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat32" type="Sprite2D" parent="." unique_id=2004030841]
+position = Vector2(11, 279)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Scarab40" type="Sprite2D" parent="." unique_id=1209310549]
+position = Vector2(120, 279)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Scarab38" type="Sprite2D" parent="." unique_id=141820885]
+position = Vector2(135, 279)
+texture = SubResource("AtlasTexture_n50x2")
+
+[node name="Bat06" type="Sprite2D" parent="." unique_id=309361877]
+position = Vector2(199, 279)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Bat09" type="Sprite2D" parent="." unique_id=2049506273]
+position = Vector2(229, 279)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime20" type="Sprite2D" parent="." unique_id=1361974931]
+position = Vector2(246, 279)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Imp21" type="Sprite2D" parent="." unique_id=1496203483]
+position = Vector2(281, 279)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Imp27" type="Sprite2D" parent="." unique_id=1307538706]
+position = Vector2(344, 279)
+texture = SubResource("AtlasTexture_ty5ty")
+
+[node name="Slime21" type="Sprite2D" parent="." unique_id=786519397]
+position = Vector2(379, 279)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat23" type="Sprite2D" parent="." unique_id=488652287]
+position = Vector2(25, 280)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime32" type="Sprite2D" parent="." unique_id=1919720698]
+position = Vector2(184, 280)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Bat22" type="Sprite2D" parent="." unique_id=1120388816]
+position = Vector2(297, 280)
+texture = SubResource("AtlasTexture_itijq")
+
+[node name="Slime12" type="Sprite2D" parent="." unique_id=41481369]
+position = Vector2(328, 280)
+texture = SubResource("AtlasTexture_baiw5")
+
+[node name="Slime27" type="Sprite2D" parent="." unique_id=44309228]
+position = Vector2(359, 280)
+texture = SubResource("AtlasTexture_baiw5")

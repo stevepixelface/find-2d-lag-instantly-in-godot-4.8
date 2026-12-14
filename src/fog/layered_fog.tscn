@@ -1,0 +1,442 @@
+[gd_scene format=3 uid="uid://bowvse2oe1jgr"]
+
+[ext_resource type="Material" uid="uid://dpbxkbolv048h" path="res://src/fog/fog_material.tres" id="1_1rmox"]
+
+[sub_resource type="Gradient" id="Gradient_d18hj"]
+offsets = PackedFloat32Array(0.45, 0.55, 0.72, 0.93)
+colors = PackedColorArray(0.627451, 0.7764706, 0.9372549, 0, 0.627451, 0.7764706, 0.9372549, 0.005, 0.627451, 0.7764706, 0.9372549, 0.04, 0.627451, 0.7764706, 0.9372549, 0.083)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_np1e5"]
+seed = 88
+frequency = 0.012
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_x41yh"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_np1e5")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_yf7s4"]
+seed = 89
+frequency = 0.015
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_17nnj"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_yf7s4")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_e2man"]
+seed = 90
+frequency = 0.018
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j61ge"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_e2man")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_g601x"]
+seed = 91
+frequency = 0.021
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_wmxxy"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_g601x")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_onj78"]
+seed = 92
+frequency = 0.024
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_p53i8"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_onj78")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_npt74"]
+seed = 93
+frequency = 0.027
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_364e6"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_npt74")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_v8i3d"]
+seed = 94
+frequency = 0.012
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_800ud"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_v8i3d")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_k04f2"]
+seed = 95
+frequency = 0.015
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ol5tw"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_k04f2")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_fsobv"]
+seed = 96
+frequency = 0.018
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_i6vjw"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_fsobv")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_awti0"]
+seed = 97
+frequency = 0.021
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j0tkh"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_awti0")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_iiklr"]
+seed = 98
+frequency = 0.024
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_q184f"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_iiklr")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_xim4q"]
+seed = 99
+frequency = 0.027
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_l5m0u"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_xim4q")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_e1vu1"]
+seed = 100
+frequency = 0.012
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_16u0x"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_e1vu1")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1t6ij"]
+seed = 101
+frequency = 0.015
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jl52e"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_1t6ij")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_4w0i7"]
+seed = 102
+frequency = 0.018
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_45cso"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_4w0i7")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_0agiw"]
+seed = 103
+frequency = 0.021
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_t6dyw"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_0agiw")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_0bq0l"]
+seed = 104
+frequency = 0.024
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_1i5pu"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_0bq0l")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_e8qgd"]
+seed = 105
+frequency = 0.027
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_84emg"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_e8qgd")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ixaep"]
+seed = 106
+frequency = 0.012
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_yvipl"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_ixaep")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_auxq6"]
+seed = 107
+frequency = 0.015
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_vdiie"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_auxq6")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ujoah"]
+seed = 108
+frequency = 0.018
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ptuug"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_ujoah")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_8rg1y"]
+seed = 109
+frequency = 0.021
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_grpdy"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_8rg1y")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_pivhg"]
+seed = 110
+frequency = 0.024
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_qyagg"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_pivhg")
+color_ramp = SubResource("Gradient_d18hj")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_53s7b"]
+seed = 111
+frequency = 0.027
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_1lctl"]
+width = 256
+height = 144
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_53s7b")
+color_ramp = SubResource("Gradient_d18hj")
+
+[node name="LayeredFog" type="Node2D" unique_id=1465965153]
+material = ExtResource("1_1rmox")
+
+[node name="Mist01" type="Sprite2D" parent="." unique_id=1426478500]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_x41yh")
+centered = false
+
+[node name="Mist02" type="Sprite2D" parent="." unique_id=1572698806]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_17nnj")
+centered = false
+
+[node name="Mist03" type="Sprite2D" parent="." unique_id=1360585424]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_j61ge")
+centered = false
+
+[node name="Mist04" type="Sprite2D" parent="." unique_id=59658115]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_wmxxy")
+centered = false
+
+[node name="Mist05" type="Sprite2D" parent="." unique_id=1287001711]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_p53i8")
+centered = false
+
+[node name="Mist06" type="Sprite2D" parent="." unique_id=1351128486]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_364e6")
+centered = false
+
+[node name="Mist07" type="Sprite2D" parent="." unique_id=1824578684]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_800ud")
+centered = false
+
+[node name="Mist08" type="Sprite2D" parent="." unique_id=1131078365]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_ol5tw")
+centered = false
+
+[node name="Mist09" type="Sprite2D" parent="." unique_id=2061871350]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_i6vjw")
+centered = false
+
+[node name="Mist10" type="Sprite2D" parent="." unique_id=1183079203]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_j0tkh")
+centered = false
+
+[node name="Mist11" type="Sprite2D" parent="." unique_id=2036900523]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_q184f")
+centered = false
+
+[node name="Mist12" type="Sprite2D" parent="." unique_id=21866610]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_l5m0u")
+centered = false
+
+[node name="Mist13" type="Sprite2D" parent="." unique_id=869549533]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_16u0x")
+centered = false
+
+[node name="Mist14" type="Sprite2D" parent="." unique_id=1904080404]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_jl52e")
+centered = false
+
+[node name="Mist15" type="Sprite2D" parent="." unique_id=842369489]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_45cso")
+centered = false
+
+[node name="Mist16" type="Sprite2D" parent="." unique_id=1323742258]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_t6dyw")
+centered = false
+
+[node name="Mist17" type="Sprite2D" parent="." unique_id=656577783]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_1i5pu")
+centered = false
+
+[node name="Mist18" type="Sprite2D" parent="." unique_id=850886464]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_84emg")
+centered = false
+
+[node name="Mist19" type="Sprite2D" parent="." unique_id=658893741]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_yvipl")
+centered = false
+
+[node name="Mist20" type="Sprite2D" parent="." unique_id=1539265435]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_vdiie")
+centered = false
+
+[node name="Mist21" type="Sprite2D" parent="." unique_id=513213724]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_ptuug")
+centered = false
+
+[node name="Mist22" type="Sprite2D" parent="." unique_id=117058392]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_grpdy")
+centered = false
+
+[node name="Mist23" type="Sprite2D" parent="." unique_id=1998991984]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_qyagg")
+centered = false
+
+[node name="Mist24" type="Sprite2D" parent="." unique_id=620771121]
+use_parent_material = true
+scale = Vector2(2, 2)
+texture = SubResource("NoiseTexture2D_1lctl")
+centered = false
